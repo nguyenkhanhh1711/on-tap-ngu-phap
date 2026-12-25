@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Ngữ Pháp Tiếng Anh — 8 Chuyên Đề & 70 Câu Trắc Nghiệm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-pine: #0e4d3b;
+      --bg-pine-dark: #093629;
+      --cream: #f9f5eb;
+      --cream-dark: #efe8d8;
+      --brown: #3a1a1a;
+      --brown-soft: #4a3535;
+      --red-main: #c8232c;
+      --red-dark: #991b1b;
+      --red-mid: #b91c1c;
+      --red-bright: #d32f2f;
+      --pine-accent: #1b5e4c;
+      --gold: #e5a93c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-pine);
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        radial-gradient(rgba(0, 0, 0, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      color: var(--brown);
+      min-height: 100vh;
+    }
+
+    .font-display {
+      font-family: 'Montserrat', 'Be Vietnam Pro', sans-serif;
+    }
+
+    /* Họa tiết caro đỏ (red tartan/plaid) */
+    .tartan-frame {
+      background-color: var(--red-main);
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 22px,
+          rgba(153, 27, 27, 0.55) 22px,
+          rgba(153, 27, 27, 0.55) 30px,
+          rgba(249, 245, 235, 0.16) 30px,
+          rgba(249, 245, 235, 0.16) 32px
+        ),
+        repeating-linear-gradient(
+          90deg,
+          transparent,
+          transparent 22px,
+          rgba(153, 27, 27, 0.55) 22px,
+          rgba(153, 27, 27, 0.55) 30px,
+          rgba(249, 245, 235, 0.16) 30px,
+          rgba(249, 245, 235, 0.16) 32px
+        ),
+        repeating-linear-gradient(
+          0deg,
+          rgba(211, 47, 47, 0.25) 0px,
+          rgba(211, 47, 47, 0.25) 8px,
+          transparent 8px,
+          transparent 44px
+        );
+      box-shadow:
+        0 14px 28px rgba(0, 0, 0, 0.28),
+        0 4px 10px rgba(0, 0, 0, 0.22);
+      border-radius: 10px;
+    }
+
+    .tartan-frame-sm {
+      background-color: var(--red-mid);
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 14px,
+          rgba(153, 27, 27, 0.5) 14px,
+          rgba(153, 27, 27, 0.5) 19px,
+          rgba(249, 245, 235, 0.14) 19px,
+          rgba(249, 245, 235, 0.14) 21px
+        ),
+        repeating-linear-gradient(
+          90deg,
+          transparent,
+          transparent 14px,
+          rgba(153, 27, 27, 0.5) 14px,
+          rgba(153, 27, 27, 0.5) 19px,
+          rgba(249, 245, 235, 0.14) 19px,
+          rgba(249, 245, 235, 0.14) 21px
+        );
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+      border-radius: 10px;
+    }
+
+    /* Ruột thẻ kem ấm viền nét đứt cổ điển */
+    .ticket-inner {
+      background-color: var(--cream);
+      border: 2px solid rgba(74, 53, 53, 0.15);
+      border-radius: 6px;
+      position: relative;
+      padding: 8px;
+    }
+
+    .ticket-dashed {
+      border: 2px dashed var(--brown-soft);
+      border-radius: 4px;
+      position: relative;
+    }
+
+    /* Hiệu ứng góc cắt nhẹ vintage */
+    .vintage-card {
+      background-color: var(--cream);
+      border-radius: 8px;
+      position: relative;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Nút tab phong cách lễ hội */
+    .tab-btn {
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background-color: var(--cream);
+      color: var(--red-main);
+      border-color: var(--brown-soft);
+      box-shadow: 0 4px 0 var(--red-dark);
+      transform: translateY(-2px);
+    }
+
+    .tab-btn:not(.active) {
+      background-color: rgba(249, 245, 235, 0.12);
+      color: var(--cream);
+      border-color: rgba(249, 245, 235, 0.35);
+    }
+
+    .tab-btn:not(.active):hover {
+      background-color: rgba(249, 245, 235, 0.22);
+    }
+
+    /* Filter pill */
+    .filter-pill {
+      transition: all 0.18s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .filter-pill.active {
+      background-color: var(--red-main);
+      color: #ffffff;
+      border-color: var(--red-dark);
+      box-shadow: 0 2px 0 var(--red-dark);
+    }
+
+    .filter-pill:not(.active) {
+      background-color: var(--cream);
+      color: var(--brown);
+      border-color: var(--brown-soft);
+    }
+
+    .filter-pill:not(.active):hover {
+      background-color: var(--cream-dark);
+    }
+
+    /* Option button */
+    .opt-btn {
+      transition: all 0.18s ease;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      background-color: #f0e6d2;
+      border-color: var(--pine-accent);
+      transform: translateX(2px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-btn.correct {
+      background-color: #e6f4ef !important;
+      border-color: var(--pine-accent) !important;
+      color: #0e4d3b !important;
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong {
+      background-color: #fde8e8 !important;
+      border-color: var(--red-main) !important;
+      color: #7f1d1d !important;
+      font-weight: 700;
+    }
+
+    .opt-btn.correct-reveal {
+      background-color: #e6f4ef !important;
+      border-color: var(--pine-accent) !important;
+      color: #0e4d3b !important;
+      font-weight: 700;
+    }
+
+    /* Accordion */
+    .accordion-content {
+      display: none;
+    }
+
+    .accordion-item.open .accordion-content {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .accordion-item.open .accordion-chevron {
+      transform: rotate(180deg);
+    }
+
+    .accordion-chevron {
+      transition: transform 0.25s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Bảng lý thuyết */
+    .grammar-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    .grammar-table th {
+      background-color: var(--pine-accent);
+      color: #ffffff;
+      padding: 8px 10px;
+      text-align: left;
+      border: 1px solid #134739;
+    }
+
+    .grammar-table td {
+      padding: 8px 10px;
+      border: 1px solid #d5cab6;
+      vertical-align: top;
+    }
+
+    .grammar-table tbody tr:nth-child(even) td {
+      background-color: #f3ede0;
+    }
+
+    /* Scrollbar nhỏ gọn cho thanh filter */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="pb-16">
+  <!-- SVG Sprite Icons (Lá nhựa ruồi, quả mọng, sao 4 cánh, chuông vàng) -->
+  <svg width="0" height="0" class="hidden" aria-hidden="true">
+    <defs>
+      <g id="icon-holly-left">
+        <path d="M40 52 C28 40, 20 26, 20 12 C28 18, 36 28, 40 52 Z" fill="#1b5e4c"/>
+        <path d="M40 52 C24 48, 12 42, 4 32 C16 32, 28 36, 40 52 Z" fill="#0e4d3b"/>
+        <path d="M40 52 C32 34, 24 20, 14 8" stroke="#3a1a1a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <path d="M36 44 C26 30, 16 20, 8 18" stroke="#3a1a1a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <circle cx="14" cy="8" r="3.6" fill="#c8232c"/>
+        <circle cx="8" cy="18" r="3.4" fill="#3a1a1a"/>
+        <circle cx="20" cy="15" r="3.2" fill="#d32f2f"/>
+      </g>
+      <g id="icon-star-4">
+        <path d="M10 0 L12.8 7.2 L20 10 L12.8 12.8 L10 20 L7.2 12.8 L0 10 L7.2 7.2 Z" fill="currentColor"/>
+      </g>
+      <g id="icon-bells">
+        <path d="M18 10 C13 12, 10 18, 10 26 L6 30 L26 32 L22 27 C23 19, 22 12, 18 10 Z" fill="#e5a93c" stroke="#3a1a1a" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle cx="16" cy="32.5" r="2.6" fill="#c8232c"/>
+        <path d="M24 8 C29 9, 34 15, 35 23 L40 27 L20 30 L23 24 C22 16, 21 10, 24 8 Z" fill="#f2c15a" stroke="#3a1a1a" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle cx="30" cy="29.5" r="2.6" fill="#c8232c"/>
+        <path d="M15 9 C18 4, 24 4, 26 8" stroke="#c8232c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="max-w-5xl mx-auto px-3 sm:px-6 pt-5 sm:pt-8">
+    <!-- HEADER BANNER PHONG CÁCH THIỆP GIÁNG SINH VINTAGE -->
+    <header class="tartan-frame p-3 sm:p-5 mb-6">
+      <div class="ticket-inner">
+        <div class="ticket-dashed px-4 py-6 sm:px-10 sm:py-8 text-center relative overflow-hidden">
+          <!-- Trang trí lá nhựa ruồi bên trái -->
+          <svg class="hidden sm:block absolute left-3 top-1/2 -translate-y-1/2 w-16 h-16 opacity-95 pointer-events-none" viewBox="0 0 56 56">
+            <use href="#icon-holly-left"/>
+          </svg>
+          <!-- Trang trí lá nhựa ruồi bên phải (lật ngang) -->
+          <svg class="hidden sm:block absolute right-3 top-1/2 -translate-y-1/2 w-16 h-16 opacity-95 pointer-events-none -scale-x-100" viewBox="0 0 56 56">
+            <use href="#icon-holly-left"/>
+          </svg>
+          <!-- Ngôi sao 4 cánh trang trí -->
+          <svg class="hidden md:block absolute left-20 top-5 w-4 h-4 text-[#c8232c]" viewBox="0 0 20 20">
+            <use href="#icon-star-4"/>
+          </svg>
+          <svg class="hidden md:block absolute right-20 top-5 w-4 h-4 text-[#3a1a1a]" viewBox="0 0 20 20">
+            <use href="#icon-star-4"/>
+          </svg>
+          <svg class="hidden md:block absolute left-24 bottom-5 w-3.5 h-3.5 text-[#3a1a1a]" viewBox="0 0 20 20">
+            <use href="#icon-star-4"/>
+          </svg>
+          <svg class="hidden md:block absolute right-24 bottom-5 w-3.5 h-3.5 text-[#c8232c]" viewBox="0 0 20 20">
+            <use href="#icon-star-4"/>
+          </svg>
+
+          <!-- Quả chuông vàng -->
+          <div class="flex justify-center mb-2">
+            <svg class="w-11 h-9" viewBox="0 0 46 38">
+              <use href="#icon-bells"/>
+            </svg>
+          </div>
+
+          <p class="font-display text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase text-[#1b5e4c] mb-1">
+            ✦ Retro Holiday Study Edition ✦
+          </p>
+          <h1 class="font-display text-2xl sm:text-4xl md:text-5xl font-black tracking-tight uppercase leading-tight">
+            <span class="text-[#3a1a1a]">ÔN TẬP</span>
+            <span class="text-[#c8232c]"> NGỮ PHÁP</span><br class="sm:hidden" />
+            <span class="text-[#1b5e4c]"> TIẾNG ANH</span>
+          </h1>
+          <p class="mt-2.5 text-sm sm:text-base font-medium text-[#4a3535] max-w-2xl mx-auto">
+            8 Chuyên Đề Trọng Tâm &amp; 70 Câu Trắc Nghiệm Luyện Tập — Chấm điểm và giải thích tức thì
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- THANH ĐIỀU HƯỚNG 2 TAB CHÍNH -->
+    <nav class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 mb-5" role="tablist">
+      <button
+        id="tab-theory-btn"
+        onclick="switchTab('theory')"
+        class="tab-btn active font-display font-extrabold text-sm sm:text-base px-6 py-3 rounded-lg border-2 flex items-center justify-center gap-2"
+        role="tab"
+        aria-selected="true"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><use href="#icon-star-4"/></svg>
+        Lý thuyết (8 Chuyên đề)
+      </button>
+      <button
+        id="tab-quiz-btn"
+        onclick="switchTab('quiz')"
+        class="tab-btn font-display font-extrabold text-sm sm:text-base px-6 py-3 rounded-lg border-2 flex items-center justify-center gap-2"
+        role="tab"
+        aria-selected="false"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><use href="#icon-star-4"/></svg>
+        Luyện tập (70 Câu hỏi)
+      </button>
+    </nav>
+
+    <!-- TAB 1: LÝ THUYẾT (8 CHUYÊN ĐỀ) -->
+    <main id="tab-theory" class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-[#f9f5eb] text-xs sm:text-sm">
+        <span class="font-medium opacity-90">Nhấn vào từng thẻ để mở rộng hoặc thu gọn nội dung lý thuyết.</span>
+        <div class="flex gap-2">
+          <button onclick="toggleAllAccordions(true)" class="px-3 py-1 rounded bg-[#f9f5eb]/15 hover:bg-[#f9f5eb]/25 border border-[#f9f5eb]/30 font-semibold transition">Mở tất cả</button>
+          <button onclick="toggleAllAccordions(false)" class="px-3 py-1 rounded bg-[#f9f5eb]/15 hover:bg-[#f9f5eb]/25 border border-[#f9f5eb]/30 font-semibold transition">Thu gọn</button>
+        </div>
+      </div>
+
+      <div id="theory-container" class="space-y-4">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </main>
+
+    <!-- TAB 2: LUYỆN TẬP (70 CÂU HỎI) -->
+    <main id="tab-quiz" class="hidden">
+      <!-- STICKY SCORE BAR -->
+      <div class="sticky top-2 z-30 mb-5">
+        <div class="tartan-frame-sm p-2">
+          <div class="bg-[#f9f5eb] border-2 border-dashed border-[#4a3535] rounded px-3 py-2.5 sm:px-5 sm:py-3">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-3 sm:gap-5 text-xs sm:text-sm font-bold">
+                <span class="text-[#3a1a1a]">
+                  Đã làm: <span id="stat-answered" class="text-[#1b5e4c] font-display text-sm sm:text-base">0</span><span class="text-[#4a3535]">/70</span>
+                </span>
+                <span class="text-[#1b5e4c]">
+                  ✓ Đúng: <span id="stat-correct" class="font-display text-sm sm:text-base">0</span>
+                </span>
+                <span class="text-[#c8232c]">
+                  ✗ Sai: <span id="stat-wrong" class="font-display text-sm sm:text-base">0</span>
+                </span>
+                <span class="bg-[#efe8d8] border border-[#4a3535]/30 px-2.5 py-0.5 rounded-full text-[#3a1a1a]">
+                  Tỷ lệ: <span id="stat-percent" class="text-[#c8232c] font-display">0%</span>
+                </span>
+              </div>
+              <button
+                onclick="openResetModal()"
+                class="font-display text-xs sm:text-sm font-extrabold px-3.5 py-1.5 rounded bg-[#c8232c] hover:bg-[#991b1b] text-white border border-[#7f1d1d] shadow-sm transition cursor-pointer"
+              >
+                ↻ Làm lại
+              </button>
+            </div>
+            <!-- Thanh tiến độ -->
+            <div class="mt-2.5 w-full h-2.5 bg-[#e5dcc9] rounded-full overflow-hidden border border-[#4a3535]/25">
+              <div id="progress-bar" class="h-full bg-[#1b5e4c] transition-all duration-300" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BỘ LỌC THEO CHUYÊN ĐỀ -->
+      <div class="mb-5">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2" id="filter-bar">
+          <!-- Rendered dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- DANH SÁCH 70 CÂU HỎI -->
+      <div id="quiz-container" class="space-y-4">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-12 text-center text-[#f9f5eb]/75 text-xs sm:text-sm">
+      <p class="flex items-center justify-center gap-2">
+        <svg class="w-3.5 h-3.5 text-[#e5a93c]" viewBox="0 0 20 20"><use href="#icon-star-4"/></svg>
+        Chúc bạn ôn tập thật hiệu quả và đạt điểm cao!
+        <svg class="w-3.5 h-3.5 text-[#e5a93c]" viewBox="0 0 20 20"><use href="#icon-star-4"/></svg>
+      </p>
+    </footer>
+  </div>
+
+  <!-- MODAL XÁC NHẬN LÀM LẠI (Không dùng confirm() gốc) -->
+  <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+    <div class="tartan-frame p-3 max-w-sm w-full">
+      <div class="ticket-inner">
+        <div class="ticket-dashed p-5 text-center">
+          <h3 class="font-display text-lg font-black text-[#3a1a1a] mb-2">Làm lại từ đầu?</h3>
+          <p class="text-sm text-[#4a3535] mb-5">Toàn bộ đáp án bạn đã chọn và điểm số hiện tại sẽ được đặt lại về 0.</p>
+          <div class="flex justify-center gap-3">
+            <button onclick="closeResetModal()" class="px-4 py-2 rounded font-bold text-sm bg-[#efe8d8] hover:bg-[#e3d9c3] text-[#3a1a1a] border border-[#4a3535] cursor-pointer">
+              Hủy
+            </button>
+            <button onclick="confirmReset()" class="px-4 py-2 rounded font-bold text-sm bg-[#c8232c] hover:bg-[#991b1b] text-white border border-[#7f1d1d] cursor-pointer">
+              Xác nhận làm lại
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DỮ LIỆU LÝ THUYẾT (8 CHUYÊN ĐỀ)
+    // =========================================================================
+    const THEORY_TOPICS = [
+      {
+        id: "tu-loai",
+        num: "01",
+        title: "Từ Loại (Parts of Speech): Danh – Tính – Động – Trạng",
+        summary: "Vị trí đứng, chức năng ngữ pháp và các hậu tố nhận biết nhanh.",
+        html: `
+          <div class="overflow-x-auto">
+            <table class="grammar-table">
+              <thead>
+                <tr>
+                  <th style="width:16%;">Loại từ</th>
+                  <th style="width:26%;">Chức năng &amp; Ý nghĩa</th>
+                  <th style="width:33%;">Vị trí thường gặp</th>
+                  <th style="width:25%;">Dấu hiệu nhận biết (Đuôi từ)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Danh từ (N)</strong></td>
+                  <td>Chỉ người, vật, nơi chốn, khái niệm. Làm chủ ngữ (S), tân ngữ (O), bổ ngữ.</td>
+                  <td>Sau mạo từ (<em>a/an/the</em>), tính từ sở hữu (<em>my, her...</em>), lượng từ (<em>many, some...</em>), giới từ (<em>in, of, for...</em>), tính từ (<em>Adj + N</em>).</td>
+                  <td><em>-tion, -sion, -ment, -ness, -ity, -ance, -ence, -ship, -hood, -er, -or, -ist, -ism, -al</em> (arrival).</td>
+                </tr>
+                <tr>
+                  <td><strong>Tính từ (Adj)</strong></td>
+                  <td>Mô tả tính chất, đặc điểm, trạng thái. Bổ nghĩa cho danh từ.</td>
+                  <td>Trước danh từ (<em>Adj + N</em>); sau động từ nối (<em>be, look, seem, become, feel, sound, smell, taste</em>); sau <em>make/find/keep + O</em>.</td>
+                  <td><em>-ful, -less, -ous, -ive, -able, -ible, -al, -ic, -ical, -y, -ed</em> (cảm xúc), <em>-ing</em> (tính chất), <em>-ly</em> (friendly, lovely).</td>
+                </tr>
+                <tr>
+                  <td><strong>Động từ (V)</strong></td>
+                  <td>Diễn tả hành động hoặc trạng thái. Làm vị ngữ chính của câu.</td>
+                  <td>Sau chủ ngữ (<em>S + V</em>); sau modal verbs (<em>can, must, should... + V0</em>); sau <em>to</em> (to V0); sau trạng từ tần suất (<em>always, often...</em>).</td>
+                  <td><em>-ize/-ise, -ify, -ate, -en</em> (strengthen, widen), tiền tố <em>en-</em> (enable, encourage).</td>
+                </tr>
+                <tr>
+                  <td><strong>Trạng từ (Adv)</strong></td>
+                  <td>Bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu.</td>
+                  <td>Đầu câu (trước dấu phẩy); trước tính từ/trạng từ khác (<em>Adv + Adj</em>); trước hoặc sau động từ thường (<em>V + Adv</em>); giữa trợ động từ và V chính.</td>
+                  <td>Thường là <strong>Adj + ly</strong> (<em>quickly, carefully</em>). Ngoại lệ: <em>fast, hard, late, early, well</em>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: "causative",
+        num: "02",
+        title: "Thể Bị Động Nhờ Vả (Causative Form)",
+        summary: "Cấu trúc Have / Get + someone/something + V0 / to V0 / V3-ed.",
+        html: `
+          <p class="mb-3 text-sm">Dùng khi chủ ngữ <strong>không tự làm</strong> mà thuê, nhờ hoặc sai bảo người khác làm việc gì đó.</p>
+          <div class="overflow-x-auto">
+            <table class="grammar-table">
+              <thead>
+                <tr>
+                  <th style="width:22%;">Loại</th>
+                  <th style="width:38%;">Cấu trúc</th>
+                  <th style="width:40%;">Ví dụ minh họa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Chủ động với Have</strong></td>
+                  <td>S + have + <strong>someone</strong> + <strong>V<sub>0</sub></strong> (+ O)</td>
+                  <td>I had a mechanic <em>repair</em> my car yesterday.</td>
+                </tr>
+                <tr>
+                  <td><strong>Chủ động với Get</strong></td>
+                  <td>S + get + <strong>someone</strong> + <strong>to V<sub>0</sub></strong> (+ O)</td>
+                  <td>She got her brother <em>to paint</em> the fence.</td>
+                </tr>
+                <tr>
+                  <td><strong>Bị động (Have / Get)</strong></td>
+                  <td>S + have / get + <strong>something</strong> + <strong>V<sub>3/ed</sub></strong> (by sb)</td>
+                  <td>We are going to have our house <em>painted</em> next week.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: "having-v3",
+        num: "03",
+        title: "Cấu Trúc Having + V3/ed (Phân Từ Hoàn Thành)",
+        summary: "Rút gọn hai mệnh đề cùng chủ ngữ khi một hành động xảy ra trước.",
+        html: `
+          <p class="mb-3 text-sm">Dùng để rút gọn 2 mệnh đề có <strong>cùng chủ ngữ</strong> khi hành động thứ nhất xảy ra <strong>xong trước</strong> rồi mới đến hành động thứ hai.</p>
+          <ul class="space-y-2 text-sm list-disc pl-5">
+            <li><strong>Chủ động:</strong> <code>Having + V3/ed, S + V...</code><br><span class="text-[#1b5e4c]">Ví dụ:</span> <strong>Having finished</strong> his homework, Tom went to bed.</li>
+            <li><strong>Bị động:</strong> <code>Having been + V3/ed, S + V...</code><br><span class="text-[#1b5e4c]">Ví dụ:</span> <strong>Having been warned</strong> about the storm, they stayed indoors.</li>
+            <li><strong>Phủ định:</strong> <code>Not having + V3/ed, S + V...</code><br><span class="text-[#1b5e4c]">Ví dụ:</span> <strong>Not having studied</strong> hard, he failed the exam.</li>
+          </ul>
+        `
+      },
+      {
+        id: "quantifiers",
+        num: "04",
+        title: "Lượng Từ (Quantifiers)",
+        summary: "many, much, (a) few, (a) little, some, any, most, all, none, both, either, neither...",
+        html: `
+          <div class="overflow-x-auto">
+            <table class="grammar-table">
+              <thead>
+                <tr>
+                  <th style="width:28%;">Nhóm danh từ đi kèm</th>
+                  <th style="width:38%;">Lượng từ thường gặp</th>
+                  <th style="width:34%;">Lưu ý quan trọng</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Đếm được số nhiều (N<sub>s/es</sub>)</strong></td>
+                  <td>many, (a) few, several, both, a number of</td>
+                  <td><strong>a few</strong> (một vài - tích cực) ≠ <strong>few</strong> (rất ít, gần như không).</td>
+                </tr>
+                <tr>
+                  <td><strong>Không đếm được (N<sub>unc</sub>)</strong></td>
+                  <td>much, (a) little, a great deal of, a large amount of</td>
+                  <td><strong>a little</strong> (một chút - đủ dùng) ≠ <strong>little</strong> (rất ít - không đủ).</td>
+                </tr>
+                <tr>
+                  <td><strong>Cả hai loại (N<sub>s/es</sub> &amp; N<sub>unc</sub>)</strong></td>
+                  <td>some, any, most, all, none, plenty of, a lot of / lots of</td>
+                  <td><em>some</em> dùng câu khẳng định/mời; <em>any</em> dùng phủ định/nghi vấn.</td>
+                </tr>
+                <tr>
+                  <td><strong>Chia động từ đặc biệt</strong></td>
+                  <td><em>A number of</em> + N<sub>s/es</sub> + <strong>V<sub>số nhiều</sub></strong><br><em>The number of</em> + N<sub>s/es</sub> + <strong>V<sub>số ít</sub></strong></td>
+                  <td><em>Each / Every / Either / Neither</em> + N số ít + <strong>V<sub>số ít</sub></strong>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: "comparisons",
+        num: "05",
+        title: "Các Cấu Trúc So Sánh (Comparisons)",
+        summary: "So sánh bằng, hơn, nhất, so sánh kép (The more..., the more...).",
+        html: `
+          <ul class="space-y-2 text-sm list-disc pl-5">
+            <li><strong>So sánh bằng:</strong> <code>as + adj/adv + as</code> (phủ định: <em>not as/so + adj/adv + as</em>).</li>
+            <li><strong>So sánh hơn:</strong> Ngắn: <code>adj/adv-er + than</code>; Dài: <code>more + adj/adv + than</code>. Có thể nhấn mạnh bằng <em>much, far, a lot, a bit, slightly</em>.</li>
+            <li><strong>So sánh nhất:</strong> Ngắn: <code>the + adj/adv-est</code>; Dài: <code>the most + adj/adv</code> (thường đi với <em>in / of / ever</em>).</li>
+            <li><strong>So sánh kép (tăng tiến):</strong> <em>ngắn-er and ngắn-er</em> / <em>more and more + dài</em> (ngày càng...).</li>
+            <li><strong>So sánh kép (tương quan):</strong> <code>The + so sánh hơn + S + V, the + so sánh hơn + S + V</code> (càng... thì càng...).</li>
+            <li><strong>Bất quy tắc:</strong> good/well → better → the best; bad/badly → worse → the worst; far → farther/further → the farthest/furthest; little → less → the least; many/much → more → the most.</li>
+          </ul>
+        `
+      },
+      {
+        id: "modal-past",
+        num: "06",
+        title: "Động Từ Khuyết Thiếu Hoàn Thành (Modal + Have + V3/ed)",
+        summary: "Suy đoán, trách móc hoặc tiếc nuối về sự việc trong quá khứ.",
+        html: `
+          <div class="overflow-x-auto">
+            <table class="grammar-table">
+              <thead>
+                <tr>
+                  <th style="width:30%;">Cấu trúc</th>
+                  <th style="width:38%;">Ý nghĩa (Quá khứ)</th>
+                  <th style="width:32%;">Ví dụ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>must have + V<sub>3/ed</sub></strong></td>
+                  <td>Chắc hẳn đã (suy đoán có căn cứ rõ ràng)</td>
+                  <td>The ground is wet. It <em>must have rained</em>.</td>
+                </tr>
+                <tr>
+                  <td><strong>can't / couldn't have + V<sub>3/ed</sub></strong></td>
+                  <td>Chắc chắn đã không thể làm (phủ định của must have)</td>
+                  <td>He <em>can't have stolen</em> it; he was with me.</td>
+                </tr>
+                <tr>
+                  <td><strong>may / might / could have + V<sub>3/ed</sub></strong></td>
+                  <td>Có lẽ đã (suy đoán không chắc chắn)</td>
+                  <td>She is late. She <em>might have missed</em> the bus.</td>
+                </tr>
+                <tr>
+                  <td><strong>should / ought to have + V<sub>3/ed</sub></strong></td>
+                  <td>Đáng lẽ nên làm (thực tế đã không làm)</td>
+                  <td>You <em>should have told</em> me earlier.</td>
+                </tr>
+                <tr>
+                  <td><strong>shouldn't have + V<sub>3/ed</sub></strong></td>
+                  <td>Đáng lẽ không nên làm (thực tế đã làm)</td>
+                  <td>I <em>shouldn't have spent</em> so much money.</td>
+                </tr>
+                <tr>
+                  <td><strong>needn't have + V<sub>3/ed</sub></strong></td>
+                  <td>Lẽ ra không cần làm (nhưng đã lỡ làm rồi)</td>
+                  <td>You <em>needn't have bought</em> bread; we have plenty.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: "other-another",
+        num: "07",
+        title: "Phân Biệt Another, Other, Others, The Other, The Others",
+        summary: "Cách dùng chính xác khi chỉ người/vật khác.",
+        html: `
+          <ul class="space-y-2 text-sm list-disc pl-5">
+            <li><strong>another + N<sub>số ít</sub></strong> (hoặc đứng một mình): Một cái/người khác bất kỳ (chưa xác định).</li>
+            <li><strong>other + N<sub>số nhiều / không đếm được</sub></strong>: Những cái/người khác bất kỳ.</li>
+            <li><strong>others</strong> (= other + N<sub>số nhiều</sub>): Những cái/người khác (đứng một mình, không kèm N).</li>
+            <li><strong>the other + N<sub>số ít / số nhiều</sub></strong>: Cái/người còn lại (hoặc những cái còn lại) trong một nhóm đã xác định.</li>
+            <li><strong>the others</strong> (= the other + N<sub>số nhiều</sub>): Tất cả những cái/người còn lại (đứng một mình).</li>
+            <li><strong>Cặp từ hay gặp:</strong> <em>one ... the other</em> (một ... cái còn lại); <em>some ... others</em> (một số ... những người khác).</li>
+          </ul>
+        `
+      },
+      {
+        id: "conditionals",
+        num: "08",
+        title: "Câu Điều Kiện (Loại 0, 1, 2, 3, Hỗn Hợp & Đảo Ngữ)",
+        summary: "Công thức, cách dùng và đảo ngữ Had / Should / Were.",
+        html: `
+          <div class="overflow-x-auto">
+            <table class="grammar-table">
+              <thead>
+                <tr>
+                  <th style="width:18%;">Loại</th>
+                  <th style="width:34%;">Mệnh đề If</th>
+                  <th style="width:28%;">Mệnh đề chính</th>
+                  <th style="width:20%;">Đảo ngữ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Loại 0</strong> (Sự thật)</td>
+                  <td>If + S + V<sub>s/es</sub> (HTĐ)</td>
+                  <td>S + V<sub>s/es</sub> (HTĐ)</td>
+                  <td><em>—</em></td>
+                </tr>
+                <tr>
+                  <td><strong>Loại 1</strong> (Có thật HT/TL)</td>
+                  <td>If + S + V<sub>s/es</sub> (HTĐ)</td>
+                  <td>S + will/can/may + V<sub>0</sub></td>
+                  <td><strong>Should</strong> + S + V<sub>0</sub>, ...</td>
+                </tr>
+                <tr>
+                  <td><strong>Loại 2</strong> (Không thật HT)</td>
+                  <td>If + S + V<sub>2/ed</sub> (<em>were</em> mọi ngôi)</td>
+                  <td>S + would/could/might + V<sub>0</sub></td>
+                  <td><strong>Were</strong> + S + (to V<sub>0</sub>), ...</td>
+                </tr>
+                <tr>
+                  <td><strong>Loại 3</strong> (Không thật QK)</td>
+                  <td>If + S + had + V<sub>3/ed</sub></td>
+                  <td>S + would/could + have + V<sub>3/ed</sub></td>
+                  <td><strong>Had</strong> + S + V<sub>3/ed</sub>, ...</td>
+                </tr>
+                <tr>
+                  <td><strong>Hỗn hợp (3 → 2)</strong></td>
+                  <td>If + S + had + V<sub>3/ed</sub> (QK)</td>
+                  <td>S + would + V<sub>0</sub> (HT)</td>
+                  <td><strong>Had</strong> + S + V<sub>3/ed</sub>, ...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="mt-3 p-3 rounded bg-[#efe8d8] border-l-4 border-[#c8232c] text-sm">
+            <strong>Từ thay thế If:</strong> <em>Unless</em> (= If ... not); <em>As long as / Provided (that)</em> (miễn là); <em>Without / But for + N/V-ing</em> (nếu không có...).
+          </div>
+        `
+      }
+    ];
+
+    // =========================================================================
+    // DỮ LIỆU 70 CÂU TRẮC NGHIỆM TRỘN LẪN + GIẢI THÍCH CHI TIẾT
+    // =========================================================================
+    const TOPIC_LABELS = {
+      "all": "Tất cả (70)",
+      "tu-loai": "Từ loại",
+      "causative": "Bị động nhờ vả",
+      "having-v3": "Having V3",
+      "quantifiers": "Lượng từ",
+      "comparisons": "So sánh",
+      "modal-past": "Modal + have V3",
+      "other-another": "Other / Another",
+      "conditionals": "Câu điều kiện"
+    };
+
+    const QUESTIONS = [
+      { id: 1, topic: "tu-loai", q: "The company needs to hire a very ______ manager to handle the crisis.", opts: ["experience", "experienced", "experiencing", "experiences"], ans: 1, exp: "Trước danh từ 'manager' cần một tính từ. 'experienced' (có kinh nghiệm) là tính từ phù hợp nhất. Dịch: Công ty cần thuê một người quản lý rất có kinh nghiệm để xử lý khủng hoảng." },
+      { id: 2, topic: "having-v3", q: "______ all the tickets for the concert, they went to a nearby café.", opts: ["Buy", "Bought", "Having bought", "Being bought"], ans: 2, exp: "Hai hành động cùng chủ ngữ 'they', hành động mua vé xảy ra xong trước khi đi quán cà phê → rút gọn chủ động bằng 'Having + V3' (Having bought). Dịch: Sau khi đã mua hết vé buổi hòa nhạc, họ đi đến quán cà phê gần đó." },
+      { id: 3, topic: "causative", q: "I must have my laptop ______ before the presentation tomorrow morning.", opts: ["repair", "to repair", "repairing", "repaired"], ans: 3, exp: "Cấu trúc bị động nhờ vả: have + something + V3/ed ('my laptop' là vật được sửa). Dịch: Tôi phải mang máy tính xách tay đi sửa trước buổi thuyết trình sáng mai." },
+      { id: 4, topic: "modal-past", q: "She forgot her umbrella, so she ______ wet on the way home.", opts: ["must have got", "can't have got", "should have got", "needn't have got"], ans: 0, exp: "Suy đoán chắc chắn về sự việc đã xảy ra trong quá khứ có căn cứ (quên ô) → 'must have + V3'. Dịch: Cô ấy quên ô, nên chắc hẳn đã bị ướt trên đường về nhà." },
+      { id: 5, topic: "comparisons", q: "The more you practice speaking English, ______ you will become.", opts: ["the fluent", "the more fluent", "more fluent", "the most fluent"], ans: 1, exp: "So sánh kép tương quan: The + so sánh hơn + S + V, the + so sánh hơn + S + V. 'fluent' là tính từ dài → 'the more fluent'. Dịch: Bạn càng luyện nói tiếng Anh nhiều, bạn sẽ càng trở nên lưu loát." },
+      { id: 6, topic: "conditionals", q: "If I ______ harder in high school, I would have a better job now.", opts: ["studied", "have studied", "had studied", "would study"], ans: 2, exp: "Câu điều kiện hỗn hợp (3 → 2): giả thiết trái quá khứ ('in high school') → If + S + had + V3, kết quả trái hiện tại ('now') → would + V0. Dịch: Nếu tôi học chăm hơn hồi cấp 3, bây giờ tôi đã có công việc tốt hơn." },
+      { id: 7, topic: "other-another", q: "I have two dogs. One is black, and ______ is white.", opts: ["another", "other", "others", "the other"], ans: 3, exp: "Trong nhóm 2 vật xác định: 'one ... the other' (một con ... con còn lại). Dịch: Tôi có hai con chó. Một con màu đen và con còn lại màu trắng." },
+      { id: 8, topic: "quantifiers", q: "There is very ______ milk left in the fridge; we need to buy some more.", opts: ["few", "a few", "little", "a little"], ans: 2, exp: "'milk' là danh từ không đếm được. Ngữ cảnh cần mua thêm → mang nghĩa tiêu cực (rất ít, gần như không còn) → dùng 'little'. Dịch: Trong tủ lạnh còn rất ít sữa; chúng ta cần mua thêm." },
+      { id: 9, topic: "tu-loai", q: "The teacher spoke ______ so that all the students could take notes easily.", opts: ["clear", "clearly", "clarity", "clarify"], ans: 1, exp: "Cần trạng từ bổ nghĩa cho động từ thường 'spoke' → 'clearly' (một cách rõ ràng). Dịch: Giáo viên nói rõ ràng để tất cả học sinh có thể ghi chép dễ dàng." },
+      { id: 10, topic: "causative", q: "We got the technician ______ the air conditioner in our office.", opts: ["fix", "fixed", "to fix", "fixing"], ans: 2, exp: "Cấu trúc nhờ vả chủ động với 'get': get + someone + to V0. Dịch: Chúng tôi đã nhờ kỹ thuật viên sửa máy lạnh ở văn phòng." },
+      { id: 11, topic: "modal-past", q: "You ______ so much food; only three guests came to the party.", opts: ["mustn't have cooked", "needn't have cooked", "can't have cooked", "might have cooked"], ans: 1, exp: "'needn't have + V3': lẽ ra không cần làm (nhưng thực tế đã lỡ làm rồi). Dịch: Lẽ ra bạn không cần nấu nhiều thức ăn thế; chỉ có 3 khách đến dự tiệc." },
+      { id: 12, topic: "having-v3", q: "______ told about the danger, the hikers decided to turn back.", opts: ["Having been", "Having", "Have been", "To be"], ans: 0, exp: "Rút gọn mệnh đề bị động (được báo trước về nguy hiểm) → 'Having been + V3'. Dịch: Sau khi được cảnh báo về mối nguy hiểm, những người đi bộ đường dài quyết định quay lại." },
+      { id: 13, topic: "comparisons", q: "This book is ______ than the one I read last month.", opts: ["much interesting", "more much interesting", "far more interesting", "most interesting"], ans: 2, exp: "So sánh hơn với tính từ dài 'interesting' → 'more interesting', có thể nhấn mạnh bằng 'far' (nhiều). Dịch: Cuốn sách này thú vị hơn nhiều so với cuốn tôi đọc tháng trước." },
+      { id: 14, topic: "other-another", q: "Some people like coffee, while ______ prefer tea.", opts: ["another", "other", "others", "the other"], ans: 2, exp: "Cặp cấu trúc 'some ... others' (một số ... những người khác). 'others' đứng một mình không kèm danh từ. Dịch: Một số người thích cà phê, trong khi những người khác thích trà hơn." },
+      { id: 15, topic: "conditionals", q: "______ you need any further assistance, please do not hesitate to call me.", opts: ["Should", "Were", "Had", "Unless"], ans: 0, exp: "Đảo ngữ câu điều kiện loại 1: Should + S + V0, mệnh đề chính (If you need → Should you need). Dịch: Nếu bạn cần hỗ trợ thêm, đừng ngần ngại gọi cho tôi." },
+      { id: 16, topic: "quantifiers", q: "A large number of students ______ participating in the volunteer program this year.", opts: ["is", "are", "was", "has been"], ans: 1, exp: "'A (large) number of + N số nhiều' luôn đi với động từ số nhiều → 'are' (this year → thì hiện tại). Dịch: Một số lượng lớn học sinh đang tham gia chương trình tình nguyện năm nay." },
+      { id: 17, topic: "tu-loai", q: "Her ______ to the project was greatly appreciated by the whole team.", opts: ["contribute", "contributing", "contribution", "contributor"], ans: 2, exp: "Sau tính từ sở hữu 'Her' cần một danh từ chỉ sự việc ('contribution': sự đóng góp). Dịch: Sự đóng góp của cô ấy cho dự án được cả nhóm đánh giá rất cao." },
+      { id: 18, topic: "causative", q: "David had his assistant ______ the meeting minutes to everyone.", opts: ["send", "to send", "sent", "sending"], ans: 0, exp: "Cấu trúc nhờ vả chủ động với 'have': have + someone + V0 (send). Dịch: David đã nhờ trợ lý gửi biên bản cuộc họp cho mọi người." },
+      { id: 19, topic: "modal-past", q: "The lights are off and nobody answers the door. They ______ out.", opts: ["should have gone", "must have gone", "needn't have gone", "would have gone"], ans: 1, exp: "Suy đoán chắc chắn có căn cứ (đèn tắt, không ai mở cửa) → 'must have + V3'. Dịch: Đèn tắt và không ai ra mở cửa. Chắc hẳn họ đã ra ngoài." },
+      { id: 20, topic: "having-v3", q: "______ his homework, Nam still stayed up late to play video games.", opts: ["Not having finished", "Having not finish", "Not finished", "Didn't finish"], ans: 0, exp: "Phủ định của phân từ hoàn thành: 'Not having + V3/ed'. Dịch: Dù chưa làm xong bài tập về nhà, Nam vẫn thức khuya chơi game." },
+      { id: 21, topic: "other-another", q: "Could I have ______ cup of tea, please?", opts: ["other", "another", "others", "the others"], ans: 1, exp: "'cup of tea' là danh từ đếm được số ít, chưa xác định → dùng 'another' (một tách khác). Dịch: Cho tôi xin thêm một tách trà nữa được không?" },
+      { id: 22, topic: "conditionals", q: "______ the traffic jam, we would have arrived at the airport on time.", opts: ["If", "Unless", "But for", "Provided that"], ans: 2, exp: "'But for + cụm danh từ' = nếu không có (= Without), dùng trong câu điều kiện loại 2/3. Dịch: Nếu không bị kẹt xe, chúng tôi đã đến sân bay đúng giờ." },
+      { id: 23, topic: "quantifiers", q: "The number of tourists visiting this city ______ dramatically over the last decade.", opts: ["have increased", "has increased", "increase", "are increasing"], ans: 1, exp: "'The number of + N số nhiều' luôn đi với động từ số ít → 'has increased' (over the last decade → hiện tại hoàn thành). Dịch: Số lượng du khách đến thành phố này đã tăng mạnh trong thập kỷ qua." },
+      { id: 24, topic: "comparisons", q: "She is by far ______ singer in the competition.", opts: ["talented", "more talented", "the most talented", "most talented"], ans: 2, exp: "'by far' thường nhấn mạnh cho so sánh nhất. 'talented' là tính từ dài → 'the most talented'. Dịch: Cô ấy là ca sĩ tài năng nhất trong cuộc thi." },
+      { id: 25, topic: "tu-loai", q: "Regular exercise will help ______ your immune system.", opts: ["strong", "strength", "strongly", "strengthen"], ans: 3, exp: "Sau 'help' cần động từ nguyên mẫu (V0). 'strengthen' (làm mạnh thêm) có hậu tố -en tạo động từ. Dịch: Tập thể dục đều đặn sẽ giúp tăng cường hệ miễn dịch." },
+      { id: 26, topic: "modal-past", q: "You ______ me you were coming; I would have picked you up at the station.", opts: ["must have told", "should have told", "can't have told", "might have told"], ans: 1, exp: "'should have + V3': đáng lẽ bạn nên làm (nhưng thực tế đã không làm). Dịch: Lẽ ra bạn nên báo cho tôi biết bạn sẽ đến; tôi đã có thể ra ga đón bạn." },
+      { id: 27, topic: "causative", q: "I'm going to have my hair ______ at that new salon this afternoon.", opts: ["cut", "to cut", "cutting", "cuts"], ans: 0, exp: "Bị động nhờ vả: have + something + V3/ed. V3 của 'cut' vẫn là 'cut'. Dịch: Chiều nay tôi sẽ đi cắt tóc ở tiệm mới đó." },
+      { id: 28, topic: "conditionals", q: "______ I known about the traffic, I would have taken the subway.", opts: ["Were", "Should", "Had", "If"], ans: 2, exp: "Đảo ngữ câu điều kiện loại 3: Had + S + V3, S + would have + V3. Dịch: Giá như tôi biết trước tình hình giao thông, tôi đã đi tàu điện ngầm." },
+      { id: 29, topic: "other-another", q: "Out of the ten applicants, two were hired and ______ were rejected.", opts: ["another", "other", "others", "the others"], ans: 3, exp: "Trong nhóm 10 người xác định, 2 người được nhận → tất cả 8 người còn lại đã xác định và đứng một mình → 'the others'. Dịch: Trong 10 ứng viên, 2 người được tuyển và những người còn lại bị từ chối." },
+      { id: 30, topic: "quantifiers", q: "Don't worry, we still have ______ minutes before the train leaves.", opts: ["few", "a few", "little", "a little"], ans: 1, exp: "'minutes' là danh từ đếm được số nhiều. 'Don't worry' mang nghĩa tích cực (vẫn còn đủ một vài phút) → 'a few'. Dịch: Đừng lo, chúng ta vẫn còn vài phút trước khi tàu chạy." },
+      { id: 31, topic: "comparisons", q: "It is getting ______ to find a parking space in the city center.", opts: ["difficult and difficult", "more and more difficult", "the most difficult", "difficulter and difficulter"], ans: 1, exp: "So sánh kép tăng tiến với tính từ dài: 'more and more + adj'. Dịch: Việc tìm chỗ đậu xe ở trung tâm thành phố ngày càng khó khăn hơn." },
+      { id: 32, topic: "having-v3", q: "______ the letter, she folded it carefully and put it in an envelope.", opts: ["Having written", "Wrote", "Write", "Having been written"], ans: 0, exp: "Hành động viết thư chủ động xảy ra xong trước khi gấp thư → 'Having written'. Dịch: Sau khi viết xong lá thư, cô ấy gấp cẩn thận rồi bỏ vào phong bì." },
+      { id: 33, topic: "tu-loai", q: "The movie was so ______ that almost everyone fell asleep halfway through.", opts: ["bore", "bored", "boring", "boredom"], ans: 2, exp: "Mô tả tính chất của sự vật ('The movie') dùng tính từ đuôi -ing: 'boring' (gây nhàm chán). Dịch: Bộ phim chán đến mức hầu như ai cũng ngủ gật giữa chừng." },
+      { id: 34, topic: "modal-past", q: "John ______ the vase; he was in a different city when it happened.", opts: ["must have broken", "should have broken", "can't have broken", "needn't have broken"], ans: 2, exp: "Phủ định suy đoán chắc chắn trong quá khứ: 'can't have + V3' (chắc chắn đã không thể làm). Dịch: John chắc chắn không thể làm vỡ chiếc bình; lúc đó anh ấy đang ở thành phố khác." },
+      { id: 35, topic: "conditionals", q: "Unless you ______ immediately, you will miss the beginning of the show.", opts: ["leave", "don't leave", "left", "will leave"], ans: 0, exp: "'Unless' mang nghĩa phủ định (= If ... not) nên động từ sau Unless ở thể khẳng định hiện tại đơn ('leave'). Dịch: Trừ khi bạn rời đi ngay, bạn sẽ lỡ phần mở đầu chương trình." },
+      { id: 36, topic: "quantifiers", q: "Do you have ______ questions before we move on to the next topic?", opts: ["some", "any", "much", "little"], ans: 1, exp: "Trong câu nghi vấn thông thường, dùng 'any' với danh từ đếm được số nhiều ('questions'). Dịch: Bạn có câu hỏi nào trước khi chúng ta chuyển sang chủ đề tiếp theo không?" },
+      { id: 37, topic: "causative", q: "The manager got all the documents ______ before the deadline.", opts: ["print", "to print", "printed", "printing"], ans: 2, exp: "Bị động nhờ vả với 'get': get + something + V3/ed ('printed'). Dịch: Người quản lý đã cho in tất cả tài liệu trước hạn chót." },
+      { id: 38, topic: "other-another", q: "I don't like this shirt. Do you have it in ______ color?", opts: ["other", "others", "another", "the others"], ans: 2, exp: "'color' là danh từ đếm được số ít, chưa xác định → 'another'. Dịch: Tôi không thích chiếc áo này. Bạn có màu nào khác không?" },
+      { id: 39, topic: "comparisons", q: "This laptop is not ______ expensive as the one we saw yesterday.", opts: ["as", "more", "most", "than"], ans: 0, exp: "So sánh bằng phủ định: not as/so + adj + as. Dịch: Chiếc laptop này không đắt bằng chiếc chúng ta xem hôm qua." },
+      { id: 40, topic: "having-v3", q: "______ a lot of patience, teaching young children can still be exhausting.", opts: ["Even required", "Having required", "Requiring", "Required"], ans: 2, exp: "Chủ động rút gọn mệnh đề chỉ hành động/tính chất đồng thời: 'Requiring' (đòi hỏi nhiều kiên nhẫn). Dịch: Dù đòi hỏi nhiều kiên nhẫn, việc dạy trẻ nhỏ vẫn có thể rất mệt mỏi." },
+      { id: 41, topic: "tu-loai", q: "The students listened ______ to the guest speaker's advice.", opts: ["attentive", "attention", "attentively", "attend"], ans: 2, exp: "Bổ nghĩa cho động từ 'listened' cần trạng từ → 'attentively' (một cách chăm chú). Dịch: Các học sinh chăm chú lắng nghe lời khuyên của diễn giả khách mời." },
+      { id: 42, topic: "conditionals", q: "______ I you, I would accept that job offer immediately.", opts: ["Was", "Were", "Had", "Should"], ans: 1, exp: "Đảo ngữ câu điều kiện loại 2: Were + S + ..., S + would + V0 (If I were you → Were I you). Dịch: Nếu tôi là bạn, tôi sẽ chấp nhận lời mời làm việc đó ngay lập tức." },
+      { id: 43, topic: "modal-past", q: "I couldn't find my keys anywhere. I ______ them at the office.", opts: ["might have left", "needn't have left", "shouldn't have left", "can't have left"], ans: 0, exp: "Suy đoán không chắc chắn về việc đã xảy ra trong quá khứ: 'might have + V3' (có lẽ đã). Dịch: Tôi không tìm thấy chìa khóa đâu cả. Có lẽ tôi đã để quên chúng ở văn phòng." },
+      { id: 44, topic: "quantifiers", q: "There isn't ______ information about the new policy on the website.", opts: ["many", "few", "much", "several"], ans: 2, exp: "'information' là danh từ không đếm được → dùng 'much' trong câu phủ định. Dịch: Không có nhiều thông tin về chính sách mới trên trang web." },
+      { id: 45, topic: "causative", q: "We had a photographer ______ pictures of our family reunion.", opts: ["take", "to take", "taken", "taking"], ans: 0, exp: "Chủ động nhờ vả với 'have': have + someone + V0 ('take'). Dịch: Chúng tôi đã thuê một nhiếp ảnh gia chụp ảnh buổi họp mặt gia đình." },
+      { id: 46, topic: "comparisons", q: "The faster you drive, ______ it is to stop in an emergency.", opts: ["the hard", "the harder", "harder", "the hardest"], ans: 1, exp: "So sánh kép tương quan: The faster..., the harder... (càng nhanh... càng khó...). Dịch: Bạn lái càng nhanh thì càng khó dừng xe khi khẩn cấp." },
+      { id: 47, topic: "other-another", q: "Many ______ students in our school are joining the English club.", opts: ["other", "another", "others", "the others"], ans: 0, exp: "Trước danh từ số nhiều 'students' (không xác định) dùng 'other'. Dịch: Nhiều học sinh khác trong trường tôi đang tham gia câu lạc bộ tiếng Anh." },
+      { id: 48, topic: "having-v3", q: "______ as the CEO of the company, Mr. Brown introduced several new policies.", opts: ["Having appointed", "Having been appointed", "Appointing", "To appoint"], ans: 1, exp: "Ông Brown 'được bổ nhiệm' (bị động) làm CEO trước khi ban hành chính sách → 'Having been appointed'. Dịch: Sau khi được bổ nhiệm làm CEO của công ty, ông Brown đã đưa ra một số chính sách mới." },
+      { id: 49, topic: "tu-loai", q: "His ______ behavior during the meeting surprised all his colleagues.", opts: ["profession", "professionally", "unprofessional", "professionalize"], ans: 2, exp: "Trước danh từ 'behavior' cần tính từ. 'unprofessional' (thiếu chuyên nghiệp) phù hợp nghĩa của câu. Dịch: Hành vi thiếu chuyên nghiệp của anh ta trong cuộc họp khiến mọi đồng nghiệp ngạc nhiên." },
+      { id: 50, topic: "modal-past", q: "You ______ to her like that; she was only trying to help you.", opts: ["shouldn't have spoken", "must have spoken", "needn't have spoken", "might have spoken"], ans: 0, exp: "'shouldn't have + V3': đáng lẽ bạn không nên làm vậy (nhưng đã lỡ làm rồi). Dịch: Lẽ ra bạn không nên nói với cô ấy như thế; cô ấy chỉ đang cố giúp bạn thôi." },
+      { id: 51, topic: "conditionals", q: "If she ______ the map earlier, we wouldn't be lost right now.", opts: ["checked", "checks", "had checked", "would check"], ans: 2, exp: "Câu điều kiện hỗn hợp (3 → 2): 'earlier' (quá khứ) → If + S + had + V3; 'right now' (hiện tại) → wouldn't + V0. Dịch: Nếu cô ấy xem bản đồ sớm hơn thì bây giờ chúng ta đã không bị lạc." },
+      { id: 52, topic: "quantifiers", q: "Each student in this class ______ to submit their essay by Friday.", opts: ["have", "has", "are", "were"], ans: 1, exp: "'Each + N số ít' luôn đi với động từ chia ở ngôi thứ 3 số ít → 'has'. Dịch: Mỗi học sinh trong lớp này phải nộp bài luận trước thứ Sáu." },
+      { id: 53, topic: "causative", q: "She got her brother ______ her move the heavy furniture upstairs.", opts: ["help", "helped", "helping", "to help"], ans: 3, exp: "Chủ động nhờ vả với 'get': get + someone + to V0 ('to help'). Dịch: Cô ấy đã nhờ anh trai giúp chuyển đồ nội thất nặng lên lầu." },
+      { id: 54, topic: "comparisons", q: "Of the two brothers, Peter is ______ one.", opts: ["tall", "the taller", "the tallest", "taller"], ans: 1, exp: "Khi so sánh giữa 2 người/vật xác định ('Of the two...'), dùng 'the + so sánh hơn' → 'the taller'. Dịch: Trong hai anh em, Peter là người cao hơn." },
+      { id: 55, topic: "having-v3", q: "______ his meal, he asked the waiter for the bill.", opts: ["Having finished", "Finish", "Finished", "Having been finished"], ans: 0, exp: "Hành động ăn xong (chủ động) xảy ra trước khi gọi tính tiền → 'Having finished'. Dịch: Sau khi ăn xong, anh ấy gọi nhân viên phục vụ tính tiền." },
+      { id: 56, topic: "conditionals", q: "You can borrow my bike ______ you promise to return it before 6 p.m.", opts: ["unless", "as long as", "without", "but for"], ans: 1, exp: "'as long as' = miễn là (dùng như từ nối thay cho If). Dịch: Bạn có thể mượn xe đạp của tôi miễn là bạn hứa trả trước 6 giờ tối." },
+      { id: 57, topic: "other-another", q: "We need to find ______ way to solve this problem before it gets worse.", opts: ["other", "others", "the others", "another"], ans: 3, exp: "'way' là danh từ đếm được số ít, chưa xác định → 'another' (một cách khác). Dịch: Chúng ta cần tìm một cách khác để giải quyết vấn đề này trước khi nó tệ hơn." },
+      { id: 58, topic: "comparisons", q: "That was ______ film I have ever watched in my life!", opts: ["the worse", "worst", "the worst", "badder"], ans: 2, exp: "Dấu hiệu 'I have ever watched' → so sánh nhất. Bất quy tắc của 'bad' là 'the worst'. Dịch: Đó là bộ phim tệ nhất tôi từng xem trong đời!" },
+      { id: 59, topic: "tu-loai", q: "The scientist made an important ______ that changed modern medicine.", opts: ["discover", "discovery", "discovering", "discovered"], ans: 1, exp: "Sau mạo từ 'an' và tính từ 'important' cần một danh từ → 'discovery' (sự phát hiện/khám phá). Dịch: Nhà khoa học đã tạo ra một phát hiện quan trọng làm thay đổi y học hiện đại." },
+      { id: 60, topic: "modal-past", q: "They ______ the test easily; they had studied for it for months.", opts: ["must have passed", "can't have passed", "shouldn't have passed", "needn't have passed"], ans: 0, exp: "Suy đoán chắc chắn có cơ sở (đã ôn nhiều tháng) → 'must have + V3'. Dịch: Chắc hẳn họ đã dễ dàng vượt qua bài kiểm tra; họ đã ôn tập suốt nhiều tháng." },
+      { id: 61, topic: "causative", q: "I'm going to have my watch ______ this weekend because it stopped working.", opts: ["fix", "to fix", "fixing", "fixed"], ans: 3, exp: "Bị động nhờ vả: have + something + V3/ed ('fixed'). Dịch: Cuối tuần này tôi sẽ mang đồng hồ đi sửa vì nó ngừng chạy rồi." },
+      { id: 62, topic: "quantifiers", q: "There were ______ people at the concert, so we could stand right at the front.", opts: ["a little", "little", "few", "much"], ans: 2, exp: "'people' là danh từ đếm được số nhiều. Mang nghĩa 'rất ít người' (nên mới đứng được ngay phía trước) → 'few'. Dịch: Có rất ít người ở buổi hòa nhạc, nên chúng tôi có thể đứng ngay hàng đầu." },
+      { id: 63, topic: "having-v3", q: "______ carefully to the instructions, he still made a silly mistake.", opts: ["Not having listened", "Having listened", "Listen", "Being listened"], ans: 1, exp: "Ngữ cảnh có 'still' (vẫn mắc lỗi ngớ ngẩn) → trước đó anh ấy ĐÃ nghe kỹ rồi → 'Having listened'. Dịch: Dù đã nghe kỹ hướng dẫn, anh ấy vẫn mắc một lỗi ngớ ngẩn." },
+      { id: 64, topic: "conditionals", q: "If it ______ tomorrow, we will have to cancel the outdoor picnic.", opts: ["rains", "rained", "will rain", "had rained"], ans: 0, exp: "Câu điều kiện loại 1 (mệnh đề chính có 'will have to'): mệnh đề If chia hiện tại đơn → 'rains'. Dịch: Nếu ngày mai trời mưa, chúng tôi sẽ phải hủy buổi dã ngoại ngoài trời." },
+      { id: 65, topic: "other-another", q: "Both of the twins are here, but where are ______ guests?", opts: ["another", "the other", "others", "each other"], ans: 1, exp: "Trước danh từ số nhiều 'guests' (những vị khách còn lại đã xác định) → 'the other'. Dịch: Cả hai anh em sinh đôi đều ở đây, nhưng những vị khách còn lại đâu rồi?" },
+      { id: 66, topic: "tu-loai", q: "The hotel room looks ______ after the renovation.", opts: ["wonderfully", "wonder", "wonderful", "wondered"], ans: 2, exp: "Sau động từ nối 'looks' (trông có vẻ) cần một tính từ → 'wonderful'. Dịch: Căn phòng khách sạn trông thật tuyệt vời sau khi cải tạo." },
+      { id: 67, topic: "comparisons", q: "My brother speaks English much ______ than he did two years ago.", opts: ["fluent", "more fluently", "fluently", "most fluently"], ans: 1, exp: "Bổ nghĩa cho động từ 'speaks' cần trạng từ. Dạng so sánh hơn của 'fluently' là 'more fluently'. Dịch: Anh trai tôi nói tiếng Anh lưu loát hơn nhiều so với hai năm trước." },
+      { id: 68, topic: "modal-past", q: "She ______ the email; she doesn't even know the sender's address.", opts: ["must have read", "should have read", "might have read", "couldn't have read"], ans: 3, exp: "Suy đoán chắc chắn là KHÔNG thể xảy ra trong quá khứ: 'couldn't have + V3'. Dịch: Cô ấy chắc chắn không thể đã đọc email đó; cô ấy thậm chí còn không biết địa chỉ người gửi." },
+      { id: 69, topic: "conditionals", q: "______ my parents' support, I could never have completed my university degree.", opts: ["Without", "Unless", "If", "Provided"], ans: 0, exp: "'Without + cụm danh từ' = nếu không có (= But for), thay cho mệnh đề If loại 3. Dịch: Nếu không có sự ủng hộ của bố mẹ, tôi đã không bao giờ hoàn thành được bằng đại học." },
+      { id: 70, topic: "quantifiers", q: "A great deal of money ______ spent on advertising every year by large companies.", opts: ["are", "is", "were", "have been"], ans: 1, exp: "'A great deal of + N không đếm được' ('money') luôn đi với động từ số ít → 'is'. Dịch: Một số tiền rất lớn được các công ty lớn chi cho quảng cáo mỗi năm." }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    let userAnswers = {}; // { [questionId]: selectedOptionIndex }
+    let currentFilter = "all";
+
+    // =========================================================================
+    // RENDER LÝ THUYẾT (ACCORDION)
+    // =========================================================================
+    function renderTheory() {
+      const container = document.getElementById("theory-container");
+      container.innerHTML = THEORY_TOPICS.map((t, idx) => `
+        <article class="accordion-item tartan-frame-sm p-2 ${idx === 0 ? 'open' : ''}" id="acc-${t.id}">
+          <div class="bg-[#f9f5eb] border-2 border-dashed border-[#4a3535] rounded overflow-hidden">
+            <button
+              onclick="toggleAccordion('${t.id}')"
+              class="w-full px-4 py-3.5 sm:px-6 sm:py-4 flex items-center justify-between gap-3 text-left hover:bg-[#f2ebdc] transition cursor-pointer"
+            >
+              <div class="flex items-center gap-3 sm:gap-4 min-w-0">
+                <span class="shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#c8232c] text-[#f9f5eb] font-display font-black text-sm sm:text-base flex items-center justify-center border-2 border-[#3a1a1a]">
+                  ${t.num}
+                </span>
+                <div class="min-w-0">
+                  <h2 class="font-display font-extrabold text-sm sm:text-lg text-[#3a1a1a] leading-snug">${t.title}</h2>
+                  <p class="text-xs sm:text-sm text-[#4a3535] truncate sm:whitespace-normal">${t.summary}</p>
+                </div>
+              </div>
+              <svg class="accordion-chevron shrink-0 w-5 h-5 text-[#1b5e4c]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="accordion-content px-4 pb-5 pt-2 sm:px-6 border-t border-dashed border-[#4a3535]/40">
+              ${t.html}
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function toggleAccordion(id) {
+      const el = document.getElementById(`acc-${id}`);
+      if (el) el.classList.toggle("open");
+    }
+
+    function toggleAllAccordions(open) {
+      document.querySelectorAll(".accordion-item").forEach(el => {
+        if (open) el.classList.add("open");
+        else el.classList.remove("open");
+      });
+    }
+
+    // =========================================================================
+    // RENDER BỘ LỌC & CÂU HỎI TRẮC NGHIỆM
+    // =========================================================================
+    function renderFilterBar() {
+      const bar = document.getElementById("filter-bar");
+      bar.innerHTML = Object.entries(TOPIC_LABELS).map(([key, label]) => `
+        <button
+          onclick="setFilter('${key}')"
+          class="filter-pill font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-full border-2 ${currentFilter === key ? 'active' : ''}"
+        >
+          ${label}
+        </button>
+      `).join("");
+    }
+
+    function setFilter(topic) {
+      currentFilter = topic;
+      renderFilterBar();
+      renderQuiz();
+    }
+
+    function renderQuiz() {
+      const container = document.getElementById("quiz-container");
+      const filtered = currentFilter === "all"
+        ? QUESTIONS
+        : QUESTIONS.filter(q => q.topic === currentFilter);
+
+      const letters = ["A", "B", "C", "D"];
+
+      container.innerHTML = filtered.map(q => {
+        const chosen = userAnswers[q.id];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = isAnswered && chosen === q.ans;
+
+        const optsHtml = q.opts.map((opt, idx) => {
+          let stateClass = "bg-white border-[#d5cab6] text-[#3a1a1a]";
+          let badgeIcon = "";
+          if (isAnswered) {
+            if (idx === q.ans && idx === chosen) {
+              stateClass = "correct";
+              badgeIcon = `<span class="ml-auto font-bold text-[#1b5e4c]">✓</span>`;
+            } else if (idx === chosen && idx !== q.ans) {
+              stateClass = "wrong";
+              badgeIcon = `<span class="ml-auto font-bold text-[#c8232c]">✗</span>`;
+            } else if (idx === q.ans) {
+              stateClass = "correct-reveal";
+              badgeIcon = `<span class="ml-auto font-bold text-[#1b5e4c]">✓ Đáp án đúng</span>`;
+            } else {
+              stateClass = "bg-[#f3ede0]/60 border-[#e2d9c8] text-[#6b5b5b] opacity-75";
+            }
+          }
+
+          return `
+            <button
+              onclick="answerQuestion(${q.id}, ${idx})"
+              ${isAnswered ? 'disabled' : ''}
+              class="opt-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-md border-2 text-sm sm:text-base ${stateClass}"
+            >
+              <span class="shrink-0 w-7 h-7 rounded-full border-2 border-current flex items-center justify-center font-display font-extrabold text-xs">
+                ${letters[idx]}
+              </span>
+              <span class="leading-snug">${opt}</span>
+              ${badgeIcon}
+            </button>
+          `;
+        }).join("");
+
+        const expHtml = isAnswered ? `
+          <div class="mt-4 p-3.5 rounded-md border-l-4 ${isCorrect ? 'bg-[#e6f4ef] border-[#1b5e4c]' : 'bg-[#fde8e8] border-[#c8232c]'} text-sm leading-relaxed">
+            <p class="font-display font-extrabold ${isCorrect ? 'text-[#1b5e4c]' : 'text-[#c8232c]'} mb-1">
+              ${isCorrect ? '✓ Chính xác!' : `✗ Chưa đúng — Đáp án đúng là ${letters[q.ans]}`}
+            </p>
+            <p class="text-[#3a1a1a]">${q.exp}</p>
+          </div>
+        ` : "";
+
+        return `
+          <article class="tartan-frame-sm p-2" id="question-card-${q.id}">
+            <div class="bg-[#f9f5eb] border-2 border-dashed border-[#4a3535] rounded p-4 sm:p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                <span class="font-display font-black text-xs uppercase tracking-wider px-2.5 py-0.5 rounded bg-[#3a1a1a] text-[#f9f5eb]">
+                  Câu ${q.id} / 70
+                </span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#efe8d8] text-[#1b5e4c] border border-[#1b5e4c]/30">
+                  ${TOPIC_LABELS[q.topic]}
+                </span>
+              </div>
+              <p class="font-bold text-base sm:text-lg text-[#3a1a1a] mb-3.5 leading-snug">
+                ${q.q}
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                ${optsHtml}
+              </div>
+              ${expHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function answerQuestion(qId, optIdx) {
+      if (userAnswers[qId] !== undefined) return; // Đã khóa câu hỏi
+      userAnswers[qId] = optIdx;
+      updateStats();
+
+      // Re-render chỉ card hiện tại để giữ vị trí cuộn mượt mà
+      const q = QUESTIONS.find(item => item.id === qId);
+      const card = document.getElementById(`question-card-${qId}`);
+      if (!q || !card) {
+        renderQuiz();
+        return;
+      }
+
+      const letters = ["A", "B", "C", "D"];
+      const isCorrect = optIdx === q.ans;
+      const optsHtml = q.opts.map((opt, idx) => {
+        let stateClass = "bg-[#f3ede0]/60 border-[#e2d9c8] text-[#6b5b5b] opacity-75";
+        let badgeIcon = "";
+        if (idx === q.ans && idx === optIdx) {
+          stateClass = "correct";
+          badgeIcon = `<span class="ml-auto font-bold text-[#1b5e4c]">✓</span>`;
+        } else if (idx === optIdx && idx !== q.ans) {
+          stateClass = "wrong";
+          badgeIcon = `<span class="ml-auto font-bold text-[#c8232c]">✗</span>`;
+        } else if (idx === q.ans) {
+          stateClass = "correct-reveal";
+          badgeIcon = `<span class="ml-auto font-bold text-[#1b5e4c]">✓ Đáp án đúng</span>`;
+        }
+        return `
+          <button
+            disabled
+            class="opt-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-md border-2 text-sm sm:text-base ${stateClass}"
+          >
+            <span class="shrink-0 w-7 h-7 rounded-full border-2 border-current flex items-center justify-center font-display font-extrabold text-xs">
+              ${letters[idx]}
+            </span>
+            <span class="leading-snug">${opt}</span>
+            ${badgeIcon}
+          </button>
+        `;
+      }).join("");
+
+      card.innerHTML = `
+        <div class="bg-[#f9f5eb] border-2 border-dashed border-[#4a3535] rounded p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+            <span class="font-display font-black text-xs uppercase tracking-wider px-2.5 py-0.5 rounded bg-[#3a1a1a] text-[#f9f5eb]">
+              Câu ${q.id} / 70
+            </span>
+            <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#efe8d8] text-[#1b5e4c] border border-[#1b5e4c]/30">
+              ${TOPIC_LABELS[q.topic]}
+            </span>
+          </div>
+          <p class="font-bold text-base sm:text-lg text-[#3a1a1a] mb-3.5 leading-snug">
+            ${q.q}
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${optsHtml}
+          </div>
+          <div class="mt-4 p-3.5 rounded-md border-l-4 ${isCorrect ? 'bg-[#e6f4ef] border-[#1b5e4c]' : 'bg-[#fde8e8] border-[#c8232c]'} text-sm leading-relaxed" style="animation: fadeIn 0.25s ease;">
+            <p class="font-display font-extrabold ${isCorrect ? 'text-[#1b5e4c]' : 'text-[#c8232c]'} mb-1">
+              ${isCorrect ? '✓ Chính xác!' : `✗ Chưa đúng — Đáp án đúng là ${letters[q.ans]}`}
+            </p>
+            <p class="text-[#3a1a1a]">${q.exp}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function updateStats() {
+      const answeredIds = Object.keys(userAnswers);
+      const totalAnswered = answeredIds.length;
+      let correctCount = 0;
+      answeredIds.forEach(id => {
+        const q = QUESTIONS.find(item => item.id === Number(id));
+        if (q && userAnswers[id] === q.ans) correctCount++;
+      });
+      const wrongCount = totalAnswered - correctCount;
+      const pct = totalAnswered > 0 ? Math.round((correctCount / totalAnswered) * 100) : 0;
+
+      document.getElementById("stat-answered").textContent = totalAnswered;
+      document.getElementById("stat-correct").textContent = correctCount;
+      document.getElementById("stat-wrong").textContent = wrongCount;
+      document.getElementById("stat-percent").textContent = `${pct}%`;
+      document.getElementById("progress-bar").style.width = `${(totalAnswered / QUESTIONS.length) * 100}%`;
+    }
+
+    // =========================================================================
+    // CHUYỂN TAB & MODAL LÀM LẠI
+    // =========================================================================
+    function switchTab(tab) {
+      const theoryEl = document.getElementById("tab-theory");
+      const quizEl = document.getElementById("tab-quiz");
+      const theoryBtn = document.getElementById("tab-theory-btn");
+      const quizBtn = document.getElementById("tab-quiz-btn");
+
+      if (tab === "theory") {
+        theoryEl.classList.remove("hidden");
+        quizEl.classList.add("hidden");
+        theoryBtn.classList.add("active");
+        theoryBtn.setAttribute("aria-selected", "true");
+        quizBtn.classList.remove("active");
+        quizBtn.setAttribute("aria-selected", "false");
+      } else {
+        theoryEl.classList.add("hidden");
+        quizEl.classList.remove("hidden");
+        quizBtn.classList.add("active");
+        quizBtn.setAttribute("aria-selected", "true");
+        theoryBtn.classList.remove("active");
+        theoryBtn.setAttribute("aria-selected", "false");
+      }
+    }
+
+    function openResetModal() {
+      document.getElementById("reset-modal").classList.remove("hidden");
+    }
+
+    function closeResetModal() {
+      document.getElementById("reset-modal").classList.add("hidden");
+    }
+
+    function confirmReset() {
+      userAnswers = {};
+      updateStats();
+      renderQuiz();
+      closeResetModal();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Khởi tạo ứng dụng
+    renderTheory();
+    renderFilterBar();
+    renderQuiz();
+    updateStats();
+  </script>
+</body>
+</html>
